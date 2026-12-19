@@ -11,8 +11,6 @@
   - [Medium](https://medium.com/@hermanwandabwa)
   - [Data Science Portfolio](https://github.com/wandabwa2004/DS_Projects) 
  
- ![GitHub stats](https://github-readme-stats.vercel.app/api?username=wandabwa2004&show_icons=true&theme=tokyonight&count_private=true)
-
 ### - Latest Articles
 <a target="_blank" href="https://github-readme-medium-recent-article.vercel.app/medium/@hermanwandabwa/0"><img src="https://github-readme-medium-recent-article.vercel.app/medium/@hermanwandabwa/0" alt="Recent Article 0">
 <a target="_blank" href="https://github-readme-medium-recent-article.vercel.app/medium/@hermanwandabwa/1"><img src="https://github-readme-medium-recent-article.vercel.app/medium/@hermanwandabwa/1" alt="Recent Article 1">  
